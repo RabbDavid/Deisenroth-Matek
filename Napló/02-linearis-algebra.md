@@ -104,4 +104,4 @@ Olvasás közbeni hangnapló a 42. oldaltól a feladatokig. Az idézetek Whisper
 
 > […] Hát ez nagyon jó!
 
-[Kapcsolódó gyakorlások](../gyakorlas/README.md) · [Keyrush](https://rabbdavid.github.io/Deisenroth-Matek/)
+[Kapcsolódó gyakorlások](../Gyakorlás/README.md) · [Keyrush](https://rabbdavid.github.io/Deisenroth-Matek/)

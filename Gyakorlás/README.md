@@ -59,9 +59,9 @@ e 12 3 -3 -12 / -3 1 2 6 / 6 5 1 0 / 13 12 3 2
 Az [ellenőrzőprogram](ellenorzes.py) tartalmazza a bemeneti mátrixokat és az eredeti válaszokat. Futtatás a repó gyökeréből Python 3-mal, külön csomag nélkül.
 
 ```sh
-python gyakorlas/ellenorzes.py
+python Gyakorlás/ellenorzes.py
 ```
 
 A Gemini-feladathoz öt összehasonlítást, a ChatGPT-feladathoz a felcserélt elemek helyét írja ki.
 
-[Keyrush bemutató](Keyrush.md)
+[Keyrush bemutató](../Tanul%C3%B3%20j%C3%A1t%C3%A9k%20%C3%A9s%20j%C3%A1t%C3%A9kos%C3%ADtott%20k%C3%B6nyv/)
